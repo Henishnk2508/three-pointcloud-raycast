@@ -1,6 +1,6 @@
 {
   "name": "three-pointcloud-raycast",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "BVH-accelerated drop-in replacement for THREE.Raycaster on Potree point clouds, returning exactly the same hits.",
   "license": "MIT",
   "repository": {
